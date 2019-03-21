@@ -19,10 +19,12 @@
 - [ ] Telegram API connections (for bots)
 - [ ] Connecting to normal ArchLinux mirrors (self-update with `pacman`)
 - [ ] Cloudflare API server (dynamic dns)
+- [ ] Inter/Local connections
 - [ ] Something missing, FIXME
 
 ### Incoming connections
 
+- [ ] inter/local connections (e.g, dns)
 - [ ] http connection (from the world)
 - [ ] ssh connections (from the world/any from bastion)
 
