@@ -40,6 +40,6 @@
 
 ## Other information
 
-- [ ] Timezone, fixed in `UTC`. Application can choose to display (`UTC+7`)
+- [ ] Timezone, fixed in `UTC`. Application can choose its timezone to display (e.g., `UTC+7`)
 - [ ] Ansible script: We will develop some simple Ansible scripts for server tuning
 - [ ] Something that I missing. FIXME
