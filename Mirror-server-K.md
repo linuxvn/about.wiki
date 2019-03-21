@@ -1,4 +1,4 @@
-** WARNING: This is WIP **
+**WARNING: This is WIP**
 
 ## General information
 
