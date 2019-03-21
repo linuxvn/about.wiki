@@ -45,3 +45,4 @@
 - [ ] Timezone, fixed in `UTC`. Application can choose its timezone to display (e.g., `UTC+7`)
 - [ ] Ansible script: We will develop some simple Ansible scripts for server tuning
 - [ ] Something that I missing. FIXME
+- [ ] All cronjob settings are given in `/etc/cron.d/mine`. Some quick cronjob setting should be migrated to that file in long term.
