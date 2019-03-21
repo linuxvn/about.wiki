@@ -24,12 +24,17 @@
 - [ ] http connection (from the world)
 - [ ] ssh connections (from the world/any from bastion)
 
-## Sudo settings
+### Sudo settings
 
 - [ ] All sudo commands have `NOPASSWD` tag
 - [ ] Backup script need root file system access, currently via `pi` user
 - [ ] Admin can switch to mirror's users via `sudo su - <user>`
 - [ ] We also provide some system specific task to Admin thanks to sudo
+
+### Management software
+
+- [ ] ufw, easy to maintain and avoid conflicts with Docker (potential)
+- [ ] iptables: FIXME
 
 ## Other information
 
