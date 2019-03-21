@@ -19,10 +19,12 @@
 - [ ] Telegram API connections (for bots)
 - [ ] Connecting to normal ArchLinux mirrors (self-update with `pacman`)
 - [ ] Cloudflare API server (dynamic dns)
+- [ ] Inter/Local connections
 - [ ] Something missing, FIXME
 
 ### Incoming connections
 
+- [ ] inter/local connections (e.g, dns)
 - [ ] http connection (from the world)
 - [ ] ssh connections (from the world/any from bastion)
 
@@ -40,9 +42,11 @@
 
 ## Other information
 
-- [ ] Timezone, fixed in `UTC`. Application can choose to display (`UTC+7`)
+- [ ] Timezone, fixed in `UTC`. Application can choose its timezone to display (e.g., `UTC+7`)
 - [ ] Ansible script: We will develop some simple Ansible scripts for server tuning
 - [ ] Something that I missing. FIXME
+- [ ] All cronjob settings are given in `/etc/cron.d/mine`.
+  Some quick cronjob setting should be migrated to that file in long term.
 
 ## Troubleshooting
 
