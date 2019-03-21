@@ -43,3 +43,30 @@
 - [ ] Timezone, fixed in `UTC`. Application can choose to display (`UTC+7`)
 - [ ] Ansible script: We will develop some simple Ansible scripts for server tuning
 - [ ] Something that I missing. FIXME
+
+## Troubleshooting
+
+### Mirror out-of-sync
+
+Check upstream status, starting from this page  https://www.archlinux.org/mirrors/status/
+
+If the upstream is good, make sure the cronie is working well.
+
+    $ journalctl  -u cronie -o cat \
+      | grep /home/www/system/archlinux/bin/cron.sh -A  6 --color
+    --
+    (mirror) CMD (rolo -p 1235 /home/www/system/archlinux/bin/cron.sh)
+    (mirror) CMDOUT (20190322-001902: PID file does exist /home/www/system/archlinux//var/archlinux//cron.sh.pid)
+    pam_unix(crond:session): session closed for user mirror
+    (root) CMD (  /root/dns/update.sh)
+    pam_unix(crond:session): session opened for user mirror by (uid=0)
+    (mirror) CMD (rolo -p 8731 -a 127.0.0.1 --no-bind ssh -fN gtnew)
+    (root) CMDOUT (:: updating f...)
+    --
+    (mirror) CMD (rolo -p 1235 /home/www/system/archlinux/bin/cron.sh)
+    (mirror) CMDOUT (20190322-011901: PID file does exist /home/www/system/archlinux//var/archlinux//cron.sh.pid)
+    pam_unix(crond:session): session closed for user mirror
+    (root) CMD (  /root/dns/update.sh)
+    pam_unix(crond:session): session opened for user mirror by (uid=0)
+    (mirror) CMD (rolo -p 8731 -a 127.0.0.1 --no-bind ssh -fN gtnew)
+    (root) CMDOUT (:: updating f...)
